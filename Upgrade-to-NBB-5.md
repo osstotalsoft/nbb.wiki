@@ -1,4 +1,4 @@
-# .NET 5 upgrade
+## .NET 5 upgrade
 * Update TargetFramework in *.csproj files to **net5.0** (for both netcoreapp and netstandard projects)
 * Update Microsoft.Extensions.*  references to version 5.0.0
 * Microsoft.CSharp package version 4.7.0
