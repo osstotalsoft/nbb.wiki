@@ -5,9 +5,9 @@
 * Upgrade Microsoft.EntityFrameworkCore.*  references to version 6.0.0 
 * Upgrade Opentracing.Contrib.*  references to version 0.8.0 and System.Data.SqlClient to version 4.8.3 to fix conflicts
 * Update Dockerfile to use the following images
-	- mcr.microsoft.com/dotnet/aspnet:aspnet:6.0-bullseye-slim
-	- mcr.microsoft.com/dotnet/sdk:aspnet:6.0-bullseye-slim
-	- mcr.microsoft.com/dotnet/runtime:aspnet:6.0-bullseye-slim
+	- mcr.microsoft.com/dotnet/aspnet:6.0-bullseye-slim
+	- mcr.microsoft.com/dotnet/sdk:6.0-bullseye-slim
+	- mcr.microsoft.com/dotnet/runtime:6.0-bullseye-slim
 	
 ## NBB 6 upgrade
 * Upgrade NNB packages version 6.x.x (latest)
